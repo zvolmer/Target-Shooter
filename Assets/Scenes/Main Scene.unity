@@ -874,7 +874,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GunController
   projectilePrefab: {fileID: 152111247478301327, guid: 248840dd84a0c41469cd6dcc37308371, type: 3}
+  firePoint: {fileID: 0}
   projectileSpeed: 40
+  projectileLifetime: 4
   spawnOffset: 0.6
 --- !u!1 &832575517
 GameObject:
@@ -1421,7 +1423,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1608199525}
         m_TargetAssemblyTypeName: GameManagerUI, Assembly-CSharp
-        m_MethodName: Restart
+        m_MethodName: RestartAndAutoStart
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1712,12 +1714,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ddda635c1bb3e941b5808cfea1bb58b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManagerUI
-  scoreText: {fileID: 967639696}
   startPanel: {fileID: 1215153849}
-  messagePanel: {fileID: 757759656}
-  messageText: {fileID: 1636201198}
+  winPanel: {fileID: 757759656}
   crosshair: {fileID: 608934776}
   restartButton: {fileID: 1001062050}
+  scoreText: {fileID: 967639696}
+  winText: {fileID: 1636201198}
   spawner: {fileID: 1857673054}
 --- !u!4 &1608199526
 Transform:
